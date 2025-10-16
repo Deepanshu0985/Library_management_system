@@ -20,7 +20,6 @@ public class Book {
     public String getAuthor() { return author; }
 
 
-    // equals/hashCode based on ISBN (unique per edition/format)
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
